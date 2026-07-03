@@ -1,0 +1,5 @@
+Saber usar la terminal es fundamental para un desarrollador porque permite gestionar archivos de forma rápida y eficiente sin depender de una interfaz visual.
+Además, es el entorno nativo donde se ejecutan herramientas clave para el flujo de trabajo diario como Git, servidores y gestores de paquetes.
+Dominar los comandos ayuda a automatizar tareas repetitivas, organizar proyectos de manera exacta y trabajar con servidores remotos en la nube.
+Aprender a usar la línea de comandos también optimiza el tiempo de trabajo, mejora la productividad y consume menos recursos del sistema.
+En conclusión, la terminal no solo agiliza el desarrollo, sino que es una habilidad obligatoria y sumamente valorada en el ámbito profesional del software.
